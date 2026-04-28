@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: lab4-postgres
+    environment:
+      POSTGRES_DB: test
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_lab4_data:/var/lib/postgresql/data
+
+volumes:
+  pg_lab4_data:
